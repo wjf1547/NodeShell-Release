@@ -1,17 +1,17 @@
 {
-  "version": "0.2.101",
-  "versionCode": 253,
+  "version": "0.2.137",
+  "versionCode": 288,
   "phone": {
-    "url": "https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.101/NodeShell-0.2.101-arm64.apk",
-    "mirror": "https://ghfast.top/https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.101/NodeShell-0.2.101-arm64.apk",
-    "size": 57232558,
-    "md5": "b50281acfe6a4f2121c576f6704509e6"
+    "url": "https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.137/NodeShell-0.2.137-arm64.apk",
+    "mirror": "https://ghfast.top/https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.137/NodeShell-0.2.137-arm64.apk",
+    "size": 57927516,
+    "md5": "1531e0d451fd15c02fc9bbbbe0324b1a"
   },
   "tv": {
-    "url": "https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.101/NodeShell-TV-0.2.101-v7a.apk",
-    "mirror": "https://ghfast.top/https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.101/NodeShell-TV-0.2.101-v7a.apk",
-    "size": 53025792,
-    "md5": "6e9abcc5ed48f2ea449a18c6284ba899"
+    "url": "https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.137/NodeShell-TV-0.2.137-v7a.apk",
+    "mirror": "https://ghfast.top/https://github.com/wjf1547/NodeShell-Release/releases/download/v0.2.137/NodeShell-TV-0.2.137-v7a.apk",
+    "size": 53736954,
+    "md5": "60a64fbe2f0a4cb7e1f349ad910b431d"
   },
-  "notes": "基座更新至 0.2.101"
+  "notes": "基座更新至 0.2.137"
 }
